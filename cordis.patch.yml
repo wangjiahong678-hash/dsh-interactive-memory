@@ -1,0 +1,6 @@
+- insert:
+    - id: dsh-interactive-memory
+      name: dsh-interactive-memory
+      config:
+        enabled: false
+

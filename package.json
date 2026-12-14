@@ -1,0 +1,28 @@
+{
+  "name": "dsh-interactive-memory",
+  "version": "0.1.0-alpha.1",
+  "private": true,
+  "type": "module",
+  "description": "Interactive memory for DSH: explicit/auto/pending memories kept as plain local records, lexical recall injection.",
+  "main": "index.mjs",
+  "exports": {
+    ".": "./index.mjs",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.mjs",
+    "cordis.patch.yml",
+    "lib",
+    "THIRD_PARTY_NOTICES.txt"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "scripts": {
+    "test": "node --test smoke.mjs privacy.test.mjs"
+  },
+  "repository": "github:wangjiahong678-hash/dsh-interactive-memory",
+  "license": "MIT"
+}

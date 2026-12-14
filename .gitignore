@@ -1,0 +1,10 @@
+.local/
+data*/
+*.jsonl
+*.log
+*.env*
+plugin-config.json
+*cache*.json
+*evidence*.json
+node_modules/
+*.bak
